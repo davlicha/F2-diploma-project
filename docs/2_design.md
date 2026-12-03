@@ -496,7 +496,7 @@ outbox у тій самій транзакції, що й перехід сеа�
 
 ### 2.6.1. Діаграма прецедентів
 
-Діаграму прецедентів побудовано за нотацією UML 2.5 (векторний вихідний файл — [use-case-diagram.svg](./images/use-case-diagram.svg)). Межа системи (Subject) — Multi-Agent Task Planning System; первинні актори розміщені ліворуч, вторинні (`«system»`) — праворуч.
+Модель прецедентів побудовано в CASE-інструменті StarUML 6 за нотацією UML 2.5 (файл моделі — [use-case-diagram.mdj](./images/use-case-diagram.mdj)); рисунок відтворює ту саму модель (векторна версія — [use-case-diagram.svg](./images/use-case-diagram.svg)). Межа системи (Subject) — Multi-Agent Task Planning System; первинні актори розміщені ліворуч, вторинні (`«system»`) — праворуч.
 
 ![Діаграма прецедентів](./images/use-case-diagram.png)
 
